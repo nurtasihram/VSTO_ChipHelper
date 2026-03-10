@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChipHelper.csproj" />
+  <Project Path="VSTO/ChipHelper_VSTO.csproj" Id="571dfdce-0596-4937-864b-0756cbd52516" />
+</Solution>
