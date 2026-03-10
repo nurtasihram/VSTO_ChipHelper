@@ -1,0 +1,56 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="VSTO\**" />
+    <EmbeddedResource Remove="VSTO\**" />
+    <None Remove="VSTO\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="VSTO\Forms\DesignView.cs" />
+    <Compile Include="VSTO\Forms\Dockables.cs" />
+    <Compile Include="VSTO\Forms\AboutChipViewer.cs" />
+    <Compile Include="VSTO\Forms\AboutChipViewer.Designer.cs" />
+    <Compile Include="VSTO\Forms\ChipViewer.cs" />
+    <Compile Include="VSTO\Forms\ChipViewer.Designer.cs" />
+    <Compile Include="VSTO\Forms\Props\FrmConfig.cs" />
+    <Compile Include="VSTO\Forms\Props\FrmConfig.Designer.cs" />
+    <Compile Include="VSTO\Forms\Props\FrmPadsList.cs" />
+    <Compile Include="VSTO\Forms\Props\FrmPadsList.Designer.cs" />
+    <Compile Include="VSTO\Forms\Props\FrmScale.cs" />
+    <Compile Include="VSTO\Forms\Props\FrmScale.Designer.cs" />
+    <Compile Include="VSTO\Forms\Props\PropFrm.cs" />
+    <Compile Include="VSTO\Forms\Props\SelList.cs" />
+    <Compile Include="VSTO\Forms\Props\SelList.Designer.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="VSTO\Ni.ico" />
+    <Content Include="Ni.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="VSTO\ChipViewProps.resx" />
+    <EmbeddedResource Include="VSTO\ChipViewProps.zh.resx" />
+    <EmbeddedResource Include="VSTO\Forms\Dockables.resx" />
+    <EmbeddedResource Include="VSTO\Forms\AboutChipViewer.resx" />
+    <EmbeddedResource Include="VSTO\Forms\ChipViewer.resx" />
+    <EmbeddedResource Include="VSTO\Forms\Props\FrmConfig.resx" />
+    <EmbeddedResource Include="VSTO\Forms\Props\FrmConfig.zh.resx" />
+    <EmbeddedResource Include="VSTO\Forms\Props\FrmPadsList.resx" />
+    <EmbeddedResource Include="VSTO\Forms\Props\FrmScale.resx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include=".github\copilot-instructions.md" />
+  </ItemGroup>
+
+</Project>
